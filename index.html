@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus360</title>
+<meta name="claude:search" content="Campus360 öğrenci süper uygulamasının tanıtım web sitesi. Koyu temalı sayfada telefon çerçevesi içinde uygulamanın çalışan sürümü denenir; modüller, bir sınav günü akışı, üniversiteler için yönetim paneli, planlar ve yol haritası anlatılır. Kampüs uygulaması açılış sayfası.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: genç, net, kendinden emin; öğrencinin dilinden konuşan bir ürün sitesi
+   IDEA: kampüs giriş kartı / öğrenci kimliği: her şey tek kartta toplanır
+   PICTURE: telefon çerçevesinde uygulamanın kendisi, canlı ve tıklanabilir
+   COLOUR and TYPE: gece laciverti zemin, mor vurgu, mavi ve yeşil destek; Space Grotesk başlık, Inter metin
+   LAYOUT: tam genişlik bantlar, 1240px içerik, telefonda başlık > uygulama > metin sırası */
+:root{color-scheme:dark;--bg:#0B0B14;--bg2:#10101E;--card:#15152A;--line:#26264A;--ink:#ECECF5;--mut:#A3A3C2;--acc:#8B7CFF;--acc2:#A99DFF;--soft:#22204A;--blue:#8FC3FF;--green:#6FE0B5;--orange:#FFB46B}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+a{color:var(--acc2)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:clamp(48px,7vw,104px) 0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;background:var(--acc);color:#0B0B14;font-weight:600;text-decoration:none;border:0;font-size:15px}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.lede{color:var(--mut);font-size:17px;max-width:60ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(11,11,20,.88);backdrop-filter:blur(10px);border-bottom:1px solid #1B1B33}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font:700 19px "Space Grotesk",sans-serif;color:var(--ink);text-decoration:none;margin-right:auto}
+.logo i{width:32px;height:32px;border-radius:10px;background:var(--acc);display:grid;place-items:center}
+.nav{display:flex;gap:22px;flex-wrap:wrap}
+.nav a{color:var(--mut);text-decoration:none;font-size:14px}
+.nav a:hover{color:var(--ink)}
+@media(max-width:760px){.nav{display:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B0B14" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/></svg></i>Campus360</a>
+    <nav class="nav" aria-label="Sayfa bölümleri">
+      <a href="#moduller">Modüller</a><a href="#sinav-gunu">Bir sınav günü</a><a href="#universiteler">Üniversiteler için</a><a href="#planlar">Planlar</a><a href="#yol-haritasi">Yol haritası</a>
+    </nav>
+    <a class="btn" href="app.html">Web'de aç</a>
+  </div>
+</header>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,64px);letter-spacing:-.02em}
+.hero h1 span{color:var(--acc2)}
+.hero .lede{margin:22px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:36px;color:var(--mut);font-size:14px}
+.facts b{display:block;color:var(--ink);font:600 22px "Space Grotesk",sans-serif}
+.phone{justify-self:center;width:min(380px,100%);aspect-ratio:380/780;border-radius:44px;padding:12px;background:linear-gradient(150deg,#2A2752,#12122A 40%,#1C1A3A);box-shadow:0 40px 90px -30px rgba(139,124,255,.45),inset 0 1px 0 rgba(255,255,255,.12)}
+.phone iframe{width:100%;height:100%;border:0;border-radius:34px;background:#0B0B14;display:block}
+.hint{text-align:center;color:var(--mut);font-size:13px;margin-top:14px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{width:min(360px,100%)}}
+</style>
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Kampüsteki her şey, <span>tek uygulamada.</span></h1>
+      <p class="lede">Sınav salonun, değişen ders saati, danışmanın, servis sırası, ders kayıtların. Campus360 bunları OBİS'in yanında, tek bir yerde toplar ve sorduğunda cevap verir.</p>
+      <div class="cta">
+        <a class="btn" href="app.html">Uygulamayı tam ekran aç</a>
+        <a class="btn ghost" href="#moduller">Neler yapıyor?</a>
+      </div>
+      <div class="facts">
+        <div><b>11</b>modül</div>
+        <div><b>3</b>dil: TR · EN · AR</div>
+        <div><b>Android · iOS · Web</b>tek kod</div>
+      </div>
+    </div>
+    <div>
+      <div class="phone"><iframe src="app.html" title="Campus360 uygulamasının çalışan sürümü" loading="eager"></iframe></div>
+      <p class="hint">Canlı prototip, dokun ve gez. Veriler örnektir.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.mods{background:var(--bg2);border-block:1px solid #1B1B33}
+.sechead{display:grid;gap:14px;margin-bottom:40px;max-width:760px}
+.sechead h2{font-size:clamp(30px,3.6vw,44px)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.mod{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.mod svg{width:26px;height:26px;color:var(--acc2)}
+.mod h3{font-size:18px}
+.mod p{margin:0;color:var(--mut);font-size:14px;line-height:1.5}
+.mod .pr{font-size:13px;color:var(--orange)}
+.mod.v1{border-color:#3A3570}
+.tag{align-self:flex-start;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--soft);color:#D7D2FF}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="mods band" id="moduller">
+  <div class="wrap">
+    <div class="sechead">
+      <h2>Her modül, öğrencilerin her gün yaşadığı bir sorundan doğdu</h2>
+      <p class="lede">Turuncu satır sorunu, altındaki satır çözümü gösteriyor. İlk sürümde çıkacak modüller işaretli.</p>
+    </div>
+    <div class="grid" id="modgrid"></div>
+  </div>
+</section>
+
+<style>
+.day .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px);align-items:start}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid #1E1E3A}
+.steps time{font:600 22px "Space Grotesk",sans-serif;color:var(--acc2);white-space:nowrap}
+.steps b{display:block;font-size:16px;margin-bottom:2px}
+.steps span{color:var(--mut);font-size:15px}
+@media(max-width:860px){.day .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="day band" id="sinav-gunu">
+  <div class="wrap">
+    <div class="sechead" style="margin:0">
+      <h2>Bir sınav günü, Campus360 ile</h2>
+      <p class="lede">Ayrı ayrı uygulamalar değil: bildirim, harita, kuyruk ve sonuç aynı hesapta birbirine bağlı.</p>
+    </div>
+    <ol class="steps">
+      <li><time>08:30</time><div><b>Salon değişti, haberin oldu</b><span>Sınavın B-204'e taşındı; sadece etkilenen öğrencilere bildirim gitti.</span></div></li>
+      <li><time>09:50</time><div><b>Hangi kapı daha boş?</b><span>Ana kapıda ~12 dk kuyruk var, yan kapıda ~3 dk. Uygulama yan kapıyı öneriyor.</span></div></li>
+      <li><time>10:05</time><div><b>Sırana kadar yol tarifi</b><span>Kampüs haritası binayı, katı ve salonu gösteriyor. Sıra numaran 12.</span></div></li>
+      <li><time>15:00</time><div><b>Sonuç açıklandı, sistem çökmedi</b><span>Notlar yoğunlukta da açılıyor; sonuç ekranı ayrı altyapıda.</span></div></li>
+      <li><time>15:05</time><div><b>Hangi sorudan puan kırıldı?</b><span>Soru bazlı puan ve hocanın notu tek ekranda. Kâğıdı görmek için dilekçe yok, itiraz uygulamadan.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.uni{background:var(--bg2);border-block:1px solid #1B1B33}
+.uni .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:grid;gap:16px}
+.panel h3{font-size:16px;color:var(--mut);font-family:Inter,sans-serif;font-weight:600}
+.row{display:grid;gap:6px}
+.row div{display:flex;justify-content:space-between;gap:12px;font-size:14px}
+.row div span:last-child{white-space:nowrap;font-weight:600}
+.bar{height:8px;border-radius:4px;background:var(--line)}
+.bar i{display:block;height:8px;border-radius:4px}
+.ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.ul li{display:flex;gap:12px;color:var(--mut)}
+.ul li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--acc)}
+.ul b{color:var(--ink);font-weight:600}
+@media(max-width:860px){.uni .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="uni band" id="universiteler">
+  <div class="wrap">
+    <div>
+      <h2 style="font-size:clamp(30px,3.6vw,44px)">Üniversiteler için: sorunları şikâyet gelmeden gör</h2>
+      <p class="lede" style="margin-top:16px">Öğrenci uygulamasının arkasında bir yönetim paneli var. OBİS ve LMS'nin yerine geçmez, onlara bağlanır.</p>
+      <ul class="ul">
+        <li><span><b>Yoğunluk ve bekleme süreleri:</b> öğrenci işleri, servis, sınav girişleri, kütüphane.</span></li>
+        <li><span><b>Duyuru takibi:</b> değişiklik kime, ne zaman ulaştı.</span></li>
+        <li><span><b>Danışmanlık erişimi:</b> görüşme talepleri ve dönüş süreleri.</span></li>
+        <li><span><b>İyileştirme ölçümü:</b> yapılan değişiklik sonraki dönem işe yaradı mı?</span></li>
+      </ul>
+    </div>
+    <div class="panel" aria-label="Yönetim paneli örneği">
+      <h3>Bugün · kampüs operasyonu (örnek veri)</h3>
+      <div class="row"><div><span>Öğrenci İşleri ort. bekleme</span><span style="color:var(--orange)">18 dk</span></div><div class="bar"><i style="width:72%;background:#FF9F4A"></i></div></div>
+      <div class="row"><div><span>Sınav girişi, ana kapı</span><span style="color:var(--orange)">12 dk</span></div><div class="bar"><i style="width:60%;background:#FF9F4A"></i></div></div>
+      <div class="row"><div><span>Kütüphane doluluğu</span><span>%62</span></div><div class="bar"><i style="width:62%;background:var(--acc)"></i></div></div>
+      <div class="row"><div><span>Ders değişikliği bildirimini görenler</span><span style="color:var(--green)">%91</span></div><div class="bar"><i style="width:91%;background:#4CC79A"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.plan.hi{border-color:var(--acc);background:#1A1838}
+.plan h3{font-size:22px}
+.plan .who{color:var(--mut);font-size:14px;margin:-8px 0 0}
+.plan ul{margin:0;padding-left:18px;color:var(--mut);font-size:15px;display:grid;gap:6px;flex:1}
+.price{font:600 20px "Space Grotesk",sans-serif}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="planlar">
+  <div class="wrap">
+    <div class="sechead"><h2>Planlar</h2><p class="lede">Notlar, sınav salonu ve zorunlu hizmetler her zaman ücretsiz. Fiyatlar henüz belirlenmedi.</p></div>
+    <div class="plans">
+      <article class="plan"><h3>Öğrenci</h3><p class="who">Herkes için</p><div class="price">Ücretsiz</div>
+        <ul><li>Kampüs haritası, sınıf ve salon bulma</li><li>Ders ve sınav takvimi, duyurular</li><li>Kuyruk ve yoğunluk bilgisi</li><li>Temel staj ilanları</li></ul></article>
+      <article class="plan hi"><h3>Öğrenci Premium</h3><p class="who">İsteyene</p><div class="price">Yakında</div>
+        <ul><li>Gelişmiş yapay zekâ asistanı</li><li>Ders kayıtlarından özet ve test</li><li>CV ve mülakat araçları</li><li>Bulut laboratuvar kredisi</li></ul></article>
+      <article class="plan"><h3>Üniversite</h3><p class="who">Kurumsal lisans</p><div class="price">Teklif ile</div>
+        <ul><li>Kurulum ve OBİS / LMS entegrasyonu</li><li>Yönetim paneli ve raporlar</li><li>Öğrenci sayısına göre lisans</li><li>Destek ve bakım</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.road{background:var(--bg2);border-top:1px solid #1B1B33}
+.ver{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0;counter-reset:v}
+.ver li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:grid;gap:8px;align-content:start}
+.ver li:first-child{border-color:var(--acc)}
+.ver b{font:600 16px "Space Grotesk",sans-serif}
+.ver span{color:var(--mut);font-size:14px;line-height:1.5}
+.ver small{color:var(--acc2);font-weight:600;font-size:13px}
+@media(max-width:1000px){.ver{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.ver{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid #1B1B33;padding:28px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+</style>
+<section class="road band" id="yol-haritasi">
+  <div class="wrap">
+    <div class="sechead"><h2>Yol haritası</h2><p class="lede">Önce Nişantaşı Üniversitesi'nde gerçek öğrencilerle denenecek, sonra diğer üniversitelere açılacak.</p></div>
+    <ol class="ver">
+      <li><small>Şimdi · prototip</small><b>Sürüm 1</b><span>Asistan, duyurular, sınav, navigasyon, takvim, ders kayıtları</span></li>
+      <li><small>Sonra</small><b>Sürüm 2</b><span>Akıllı kuyruk, akademik takip, çalışma alanları</span></li>
+      <li><small>Sonra</small><b>Sürüm 3</b><span>Kariyer ve staj, öğrenci finans, kampüs topluluğu</span></li>
+      <li><small>Sonra</small><b>Sürüm 4</b><span>Sanal laboratuvar, dijital tahta, kişisel öğrenme</span></li>
+      <li><small>Sonra</small><b>Sürüm 5</b><span>Kampüs tahmin motoru ve gelişmiş yönetim analitiği</span></li>
+    </ol>
+    <div class="cta" style="margin-top:40px"><a class="btn" href="app.html">Prototipi web'de aç</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>Campus360 · prototip v0.1</span><span>Sitedeki tüm sayılar ve isimler örnek veridir.</span></div>
+</footer>
+
+<script>
+{
+  const I = {
+    nav:'<path d="M3 11l19-9-9 19-2-8-8-2z"/>',
+    queue:'<circle cx="9" cy="7" r="3"/><path d="M3 21v-1a6 6 0 0 1 12 0v1"/><path d="M17 11h4M19 9v4"/>',
+    exam:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',
+    ai:'<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/>',
+    lab:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+    career:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
+    space:'<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>',
+    cal:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+    fin:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>',
+    com:'<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20a6 6 0 0 1 12 0M14 20a4 4 0 0 1 8 0"/>',
+    cls:'<rect x="2" y="5" width="15" height="13" rx="2"/><path d="M17 10l5-3v10l-5-3"/>'
+  };
+  const mods = [
+    ['nav','Smart Navigation','Sınıfı, salonu, ofisi bul','Yanlış binada salon aramak',1],
+    ['exam','Smart Exam','Salon, sıra, soru bazlı puan, dijital kâğıt ve itiraz','Kâğıdı görmek için dilekçe',1],
+    ['ai','Smart Assistant','Danışmanını, doğru birimi ve değişiklikleri anında söyler','Danışmanını bilmemek, geç duyurular',1],
+    ['cal','Smart Academic','Ders programı, ödev, materyal bildirimi, mezuniyet takibi','Geç yüklenen ders materyali',1],
+    ['cls','Smart Classroom','Sınıf ve online ders kayıtları, KEP, kayıtta konu arama','Kaçırılan dersler',1],
+    ['queue','Smart Queue','Öğrenci işleri ve servis için dijital sıra, bekleme süresi','Kuyrukta beklemek',1],
+    ['space','Smart Space','Kütüphanede boş masa, çalışma odası rezervasyonu','Sınav haftası dolu kütüphane',1],
+    ['lab','Smart Lab','Uzaktan sanal laboratuvar, Python ve SQL ortamı','Yetersiz bilgisayar',0],
+    ['career','Smart Career','Staj eşleştirme, CV, mülakat provası','Az kariyer ve staj desteği',0],
+    ['fin','Smart Finance','Harç, taksit, burs ve ödeme hatırlatmaları','Dağınık ödeme bilgisi',0],
+    ['com','Smart Community','Kulüpler, etkinlikler, proje arkadaşı, kayıp eşya','Kampüste yalnız hissetmek',0]
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const g = document.getElementById('modgrid');
+  g.innerHTML = mods.map(([ic,t,d,p,v1]) => `<article class="mod${v1?' v1':''}">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[ic]}</svg>
+    <h3>${esc(t)}</h3><p class="pr">${esc(p)}</p><p>${esc(d)}</p>${v1?'<span class="tag">İlk sürümde</span>':''}</article>`).join('');
+}
+</script>
+</body>
+</html>
